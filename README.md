@@ -1,14 +1,7 @@
-# Broadser for Mac — downloads
+# Boardser for Mac
 
-The disk images and update files of **Broadser for Mac** from
-[broadser.kens-toolbox.com](https://broadser.kens-toolbox.com), one GitHub release per
-version. The source lives elsewhere; this repository only holds what people download.
+[Boardser website](https://boardser.com/) · [Latest release](https://github.com/Ken-pan/broadser-releases/releases/latest) · [All versions](https://github.com/Ken-pan/broadser-releases/releases)
 
-- **Download:** https://broadser.kens-toolbox.com/mac/download/latest (the newest
-  `Broadser.dmg`, signed with Apple's Developer ID and notarized).
-- **Updates:** installed copies read the feed on broadser.kens-toolbox.com and download
-  the `.zip` of the release it names. Each update must be signed by the same developer,
-  and only a newer version is installed.
-- **The Mac App Store version** is updated by the App Store, not from here.
+For a new installation, open the latest release and download **Boardser.dmg** from Assets. The ZIP files support app updates. If you installed Boardser through the Mac App Store, use the App Store for updates.
 
-Questions: https://broadser.kens-toolbox.com/support
+The repository keeps its original URL so existing download and update links continue to work. Older versions may use the name Broadser.
